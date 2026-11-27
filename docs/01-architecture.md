@@ -538,7 +538,7 @@ Zalo-Tele-intergrated-financial-apps/
 │   ├── wt-env.sh           # per-worktree ports and dev database
 │   ├── bot-e2e/            # real-chat bot checker: bot-e2e.mjs, scenarios.json
 │   └── test-report/        # build-report.mjs: JSON + test results → Excel
-├── .github/workflows/ci.yml # npm ci, typecheck, lint, test, then the agent's pytest, on every PR and push to main
+├── .github/workflows/ci.yml # npm ci, typecheck, lint, test, then the agent's pytest, on every PR and on pushes to main and staging
 ├── playwright.config.ts    # e2e: client/e2e against a test API + Vite
 ├── eslint.config.js
 ├── .worktreeinclude        # git-ignored files copied into each worktree (server/.env)
